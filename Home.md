@@ -43,9 +43,9 @@
 ### 6. API 만들기
 - 담당자: 진하
 - 세부 내용
-  - 모델 입력 데이터 관리
-  - Service Router
-  - 모델 출력 데이터 관리
+  - Schemas
+  - Service(Routes)
+  - Models
   - CRUD
 
 ### 7. API 배포하기
